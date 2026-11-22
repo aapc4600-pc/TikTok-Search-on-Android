@@ -21,6 +21,8 @@ jobs:
           python-version: '3.12'
 
       - uses: android-actions/setup-android@v3
+        with:
+          packages: ''
 
       - uses: gradle/actions/setup-gradle@v4
         with:
